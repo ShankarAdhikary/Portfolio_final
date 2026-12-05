@@ -1,0 +1,73 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="70" x2="1500" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111820"/>
+      <stop offset="1" stop-color="#05080B"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D7D1C0"/>
+      <stop offset="1" stop-color="#A59F90"/>
+    </linearGradient>
+    <linearGradient id="paperDark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#454942"/>
+      <stop offset="1" stop-color="#252B2B"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#000" flood-opacity=".5"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" stroke="#B5C0C4" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <ellipse cx="1230" cy="210" rx="310" ry="210" fill="#B83731" fill-opacity=".12" filter="url(#soft)"/>
+
+  <g opacity=".55" stroke="#A8B4B5" stroke-width="2">
+    <path d="M80 690C260 580 330 720 510 585C690 450 725 590 900 440C1090 275 1200 390 1510 120"/>
+    <path d="M170 790C370 650 440 760 590 650C760 525 820 700 1000 550C1170 410 1290 510 1510 320"/>
+    <circle cx="510" cy="585" r="8" fill="#B83731" stroke="none"/>
+    <circle cx="900" cy="440" r="8" fill="#B83731" stroke="none"/>
+    <circle cx="1200" cy="390" r="8" fill="#B83731" stroke="none"/>
+  </g>
+
+  <g filter="url(#shadow)" transform="rotate(-8 520 470)">
+    <rect x="205" y="215" width="610" height="470" rx="12" fill="url(#paper)"/>
+    <rect x="245" y="270" width="250" height="18" rx="9" fill="#4B504D"/>
+    <rect x="245" y="320" width="410" height="10" rx="5" fill="#77786D"/>
+    <rect x="245" y="350" width="350" height="10" rx="5" fill="#77786D"/>
+    <rect x="245" y="412" width="220" height="140" rx="5" fill="#B8B19E"/>
+    <path d="M270 518L335 456L390 486L445 430" stroke="#59605D" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="445" cy="430" r="10" fill="#B83731"/>
+    <rect x="505" y="412" width="245" height="12" rx="6" fill="#77786D"/>
+    <rect x="505" y="446" width="190" height="12" rx="6" fill="#77786D"/>
+    <rect x="505" y="480" width="220" height="12" rx="6" fill="#77786D"/>
+    <rect x="505" y="530" width="130" height="42" rx="5" fill="#B83731"/>
+    <text x="532" y="558" fill="#F2EDE0" font-family="monospace" font-size="18" letter-spacing="3">TRACE</text>
+  </g>
+
+  <g filter="url(#shadow)" transform="rotate(10 1040 470)">
+    <rect x="850" y="240" width="470" height="380" rx="12" fill="url(#paperDark)"/>
+    <path d="M900 360H1260M900 420H1260M900 480H1260M900 540H1180" stroke="#AAB3AE" stroke-opacity=".28" stroke-width="3"/>
+    <circle cx="1030" cy="430" r="112" stroke="#D7D1C0" stroke-opacity=".7" stroke-width="3"/>
+    <path d="M945 430H1115M1030 345V515" stroke="#D7D1C0" stroke-opacity=".45" stroke-width="3"/>
+    <circle cx="1030" cy="430" r="9" fill="#B83731"/>
+    <text x="900" y="310" fill="#D7D1C0" font-family="monospace" font-size="18" letter-spacing="4">OPEN SOURCE INTEL</text>
+    <text x="900" y="585" fill="#B83731" font-family="monospace" font-size="15" letter-spacing="3">CASE / 0042</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="1195" cy="635" r="112" fill="#10171C" stroke="#C9C4B6" stroke-width="16"/>
+    <circle cx="1195" cy="635" r="82" stroke="#667379" stroke-width="2" opacity=".8"/>
+    <path d="M1275 715L1405 845" stroke="#C9C4B6" stroke-width="28" stroke-linecap="round"/>
+    <path d="M1275 715L1405 845" stroke="#566168" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="1195" cy="635" r="48" stroke="#B83731" stroke-width="3" opacity=".9"/>
+  </g>
+
+  <text x="86" y="826" fill="#D7D1C0" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="7">TRYHACKME / OSINT WRITE-UP</text>
+  <text x="87" y="862" fill="#93A0A3" font-family="monospace" font-size="17" letter-spacing="3">CACHE ME OUTSIDE · FIELD NOTES</text>
+</svg>
