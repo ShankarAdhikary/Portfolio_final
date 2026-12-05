@@ -1,5 +1,5 @@
 const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || 'https://shankar-adhikaryportfolio-2026.netlify.app';
+    process.env.NEXT_PUBLIC_SITE_URL || 'https://adhikaryshankar.cv';
 
 export const config = {
     siteUrl,
