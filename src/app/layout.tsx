@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     siteName: "Shankar Adhikary",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-image-v2.png",
         width: 1200,
         height: 630,
         alt: "Shankar Adhikary - Cybersecurity student",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shankar Adhikary | Cybersecurity",
     description: "Cybersecurity portfolio of Shankar Adhikary",
-    images: ["/og-image.png"],
+    images: ["/.png"],
     creator: "@adhikaryxshankar",
   },
   robots: {
@@ -81,7 +81,7 @@ export default async function RootLayout({
       config.siteUrl,
     ],
     description: "Cybersecurity student focused on offensive security, OSINT, dark web research, digital investigations, and national security.",
-    image: new URL("/og-image.png", config.siteUrl).toString(),
+    image: new URL("/og-image-v2.png", config.siteUrl).toString(),
     knowsAbout: ["Offensive Security", "OSINT", "Dark Web Research", "Digital Investigations", "DevSecOps", "Critical Infrastructure Protection", "National Security"],
   };
 
